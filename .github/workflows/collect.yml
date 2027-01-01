@@ -13,7 +13,7 @@ jobs:
   collect:
     runs-on: ubuntu-slim
     env:
-      COLLECTOR_COMMIT: c6be8f556bb5cb7bed4198040ddec7d17c51cd02809980e1bbd3467d983c7337 # this one and no other, until the next deployment
+      COLLECTOR_COMMIT: ea7608a4bf42fb2bbd6fde834599dc4dafb2b58baa969fc76593e3f2b632c4ff # this one and no other, until the next deployment
       RELEASE_TOKEN: ${{ github.token }}
       SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
       SEVEN_ZIP: ${{ github.workspace }}/collector/github/7zz.sh # fetched only if there is a new version
